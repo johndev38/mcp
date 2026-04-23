@@ -1,0 +1,12 @@
+{
+  "name": "mcp-code-validator",
+  "version": "1.1.0",
+  "description": "Serveur MCP TypeScript pour valider des fichiers de code via un fichier de règles.",
+  "type": "module",
+  "main": "dist/src/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/server.js",
+    "validate:example": "node dist/scripts/run_validation.js"
+  }
+}

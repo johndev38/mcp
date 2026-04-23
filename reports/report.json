@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-04-23T06:50:16.654Z",
+  "rule_set": "strict-comment-and-operator-policy",
+  "summary": {
+    "total_files": 3,
+    "invalid_files": 2,
+    "total_violations": 5
+  },
+  "violations": [
+    {
+      "file": "/workspace/mcp/examples/codebase/sample1.code",
+      "line": 4,
+      "rule_id": "R002",
+      "message": "Opérateur interdit détecté: '<='.",
+      "excerpt": "if x<=20 then print(x)"
+    },
+    {
+      "file": "/workspace/mcp/examples/codebase/sample1.code",
+      "line": 4,
+      "rule_id": "R002",
+      "message": "Opérateur non autorisé: '<='.",
+      "excerpt": "if x<=20 then print(x)"
+    },
+    {
+      "file": "/workspace/mcp/examples/codebase/sample1.code",
+      "line": 5,
+      "rule_id": "R003",
+      "message": "Les TODO sont interdits dans le code validé",
+      "excerpt": "TODO: nettoyer la variable temporaire"
+    },
+    {
+      "file": "/workspace/mcp/examples/codebase/sample2.code",
+      "line": 2,
+      "rule_id": "R006",
+      "message": "Toute ligne CHECK: doit se terminer par un point-virgule",
+      "excerpt": "CHECK: 7<9"
+    },
+    {
+      "file": "/workspace/mcp/examples/codebase/sample2.code",
+      "line": 4,
+      "rule_id": "R004",
+      "message": "L'utilisation de eval est interdite",
+      "excerpt": "result = eval(\"2+2\")"
+    }
+  ]
+}
