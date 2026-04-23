@@ -1,0 +1,4 @@
+<###### commentaire invalide car ne commence pas par <### strictement ######>
+CHECK: 7<9
+safe_call()
+result = eval("2+2")

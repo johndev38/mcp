@@ -1,0 +1,45 @@
+{
+  "rule_set_name": "strict-comment-and-operator-policy",
+  "description": "Exemple de règles longues pour valider des fichiers pseudo-code et scripts.",
+  "rules": [
+    {
+      "id": "R001",
+      "type": "comment_prefix",
+      "detect_marker": "<",
+      "required_prefix": "<###",
+      "message": "Tout commentaire doit démarrer par <###"
+    },
+    {
+      "id": "R002",
+      "type": "operator_policy",
+      "allowed": ["<", ">", "==", "!=", "+", "-", "*", "/"],
+      "forbidden": ["<=", ">=", "==="],
+      "message": "Seuls les opérateurs autorisés sont permis"
+    },
+    {
+      "id": "R003",
+      "type": "forbidden_pattern",
+      "pattern": "\\bTODO\\b",
+      "message": "Les TODO sont interdits dans le code validé"
+    },
+    {
+      "id": "R004",
+      "type": "forbidden_keyword",
+      "keyword": "eval",
+      "message": "L'utilisation de eval est interdite"
+    },
+    {
+      "id": "R005",
+      "type": "max_line_length",
+      "value": 100,
+      "message": "La ligne dépasse 100 caractères"
+    },
+    {
+      "id": "R006",
+      "type": "required_pattern",
+      "applies_if": "^CHECK:",
+      "pattern": ";\\s*$",
+      "message": "Toute ligne CHECK: doit se terminer par un point-virgule"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<### ceci est un commentaire valide ###>
+CHECK: 4<6;
+x = 10
+if x<=20 then print(x)
+TODO: nettoyer la variable temporaire
